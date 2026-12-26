@@ -127,10 +127,7 @@ function outline(){
  el.steps.querySelectorAll('button').forEach(b=>b.onclick=()=>jump(+b.dataset.jump*duration*2))
 }
 const synth=window.speechSynthesis
-function voice(){
- const voices=synth?.getVoices().filter(v=>v.localService)||[]
- return (!state.lang&&voices.find(v=>/^hi/i.test(v.lang)))||voices.find(v=>/^en[-_]IN/i.test(v.lang))||voices.find(v=>/^en/i.test(v.lang))
-}
+$('#chooseVoice').onclick=()=>chooseVoice(!!state.lang)
 function soundIcon(){
  const on=!!(state.voice&&voice())
  el.sound.innerHTML=icon(on?'volume':'mute')
@@ -146,12 +143,12 @@ function speak(){
  silence()
  const v=voice()
  if(!v||!state.voice||!playing)return
- const line=el.words.textContent.split(' ')
+ const line=spokenLine(v,el.words.textContent,hindiBoard[cue],!!state.lang).split(' ')
  const offset=Math.floor((t%duration)/duration*line.length)
  utterance=new SpeechSynthesisUtterance(line.slice(offset).join(' '))
  utterance.voice=v
  utterance.lang=v.lang
- utterance.rate=speed
+ utterance.rate=speed*.94
  utterance.onerror=e=>{if(e.utterance===utterance||e.target===utterance)toast('Voice unavailable. Read the explanation below.')}
  synth.speak(utterance)
 }

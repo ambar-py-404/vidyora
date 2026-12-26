@@ -40,6 +40,20 @@ test('No runtime external assets',()=>{
  }
  assert.ok(html.includes("connect-src 'none'"))
 })
+test('Hindi pronunciation and saved voice choice',()=>{
+ const voices=['Ravi','Heera'].map(name=>({name,lang:'en-IN',voiceURI:name,localService:true}))
+ const state={}
+ const context={state,synth:{getVoices:()=>voices}}
+ const [board,topics,choose,line]=runInNewContext(read('speech.js')+'\n;[hindiBoard,hindiTopics,voice,spokenLine]',context)
+ assert.equal(board.length,12)
+ assert.equal(topics.length,12)
+ assert.equal(choose().name,'Heera')
+ voices.push({name:'Hindi',lang:'hi-IN',voiceURI:'hi',localService:true})
+ assert.equal(line(choose(),'test',board[0]),board[0])
+ assert.equal(choose(true).name,'Heera')
+ state.hindiVoice='Ravi'
+ assert.equal(choose().name,'Ravi')
+})
 test('12 study blocks each have a check and two worked problems',()=>{
  const blocks=runInNewContext(read('topics.js')+'\n;topics')
  assert.equal(blocks.length,12)
