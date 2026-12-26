@@ -43,6 +43,12 @@ function spokenLine(v,roman,hindi,english=false){
   ek:'ake',hai:'hey',hain:'hen',ko:'koh',ki:'kee',bhi:'bhee',aur:'ore',par:'pur',se:'say',ka:'kaa',kya:'kyaa',ab:'ub',liye:'lee-yay',sirf:'sirf',nahi:'nahee',neeche:'nee-chay',upar:'oopar',toh:'toh',ho:'ho',woh:'voh',ye:'yeh',cos:'cosine',u:'you'
  })[word.toLowerCase()])
 }
+// Only use fixed file names and bundled voices. Old preferences keep their device selection in Kinematics.
+const hasTeacher=id=>/^c[0-4]$/.test(id)
+const teacherSelected=()=>state.hindiTrack!=='original'
+function audioPath(id,teacher=teacherSelected()){
+ return (teacher&&hasTeacher(id)?'audio/teacher/':'audio/')+id+'.mp3'
+}
 let track
 const studio=(english=!!state.lang)=>!english&&state.narrator!=='device'
 function playClip(id,rate=1,offset=0,onDone=()=>{}){

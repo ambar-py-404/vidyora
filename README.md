@@ -12,7 +12,7 @@ Notes, attempts and study progress are stored in this browser. Use the profile m
 
 ## Narration
 
-Vidyora includes 54 MP3 clips generated locally using [Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx) and the [Kokoro Hindi voice hf_alpha](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md). The model is not bundled. The foundation lessons always use the included audio. Kinematics also allows installed voices. English board narration needs a local English voice.
+The five Units and Measurements topics default to the new Hindi teacher voice (hm_omega). The voice menu also offers the original narration. Vidyora includes 54 original MP3 clips generated locally using [Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx) and the [Kokoro Hindi voice hf_alpha](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md). The model is not bundled. The foundation lessons always use the included audio. Kinematics also allows installed voices. English board narration needs a local English voice.
 
 ## Optional local tutor
 

@@ -9,6 +9,8 @@
 .batch .unitBoard audio{width:100%}
 .batch .unitBoard .row{flex-wrap:nowrap}
 .batch .unitBoard select{max-width:85px}
+.batch .unitBoard #teacherVoice{max-width:150px;margin-left:4px}
+.unitBoard .between{flex-wrap:wrap;gap:8px}
 .batch h2,.daily h2{font-size:20px}
 .batch .feature{min-height:240px;background:linear-gradient(105deg,#112446,#173777 68%,#234aa0)}
 .batch .feature>svg{right:0;width:43%}

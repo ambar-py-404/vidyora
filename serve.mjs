@@ -41,7 +41,7 @@ if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href)crea
  const path=req.url.split('?')[0]
  const file=path==='/'?'/index.html':path
  const mime=types[extname(file)]
- if(!/^\/(?:[a-zA-Z-]+\/)?[a-zA-Z0-9-]+\.[a-z0-9]+$/.test(file)||!mime){res.writeHead(404).end();return}
+ if(!mime||!/^\/(?:[a-zA-Z-]+\/|audio\/teacher\/)?[a-zA-Z0-9-]+\.[a-z0-9]+$/.test(file)){res.writeHead(404).end();return}
  try{
   const data=await readFile(new URL('.'+file,import.meta.url))
   res.writeHead(200,{'Content-Type':mime==='audio/mpeg'?mime:mime+'; charset=utf-8','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY','Cache-Control':'no-store'}).end(data)
