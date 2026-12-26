@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#f7f8fc">
+<title>Projectile Motion · Vidyora</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="classroom.css">
+<script defer src="lessons.js"></script>
+<script defer src="classroom.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="logo" href="#classroom"><img src="mark.svg" width="37" height="37" alt="">Vidyora</a>
+<nav aria-label="Study">
+<a href="#classroom" data-i="board">Classroom</a>
+<a href="#practice" data-i="target">Practice</a>
+<a href="#planner" data-i="calendar">Study plan</a>
+<a href="#library" data-i="books">Library</a>
+</nav>
+<div class="account"><button id="course">Class 11 · JEE <i data-i="down"></i></button><button id="profile" aria-label="Local profile and settings" title="Local profile and settings"><i data-i="person"></i></button></div>
+</div></header>
+<main class="wrap">
+<section id="classroom">
+<div class="trail"><a href="#library" data-i="atom">Physics</a><i data-i="right"></i>Kinematics<i data-i="right"></i>Lesson 09</div>
+<div class="title"><h1>Projectile Motion</h1><div class="actions"><button id="save" class="outline" data-i="bookmark" aria-label="Bookmark lesson"></button><button id="notes" class="outline" data-i="note">My notes</button></div></div>
+<div class="grid">
+<div class="left">
+<section id="player" aria-label="Interactive lesson player">
+<div class="boardHead"><span><b></b>Interactive board</span><button id="lab" data-i="sliders">Experiment</button></div>
+<div id="screen"></div>
+<div id="labPanel" hidden><label>Launch angle <output id="deg">48°</output><input aria-label="Launch angle" id="angle" type="range" min="20" max="55" value="48"></label><div id="measure"></div><button id="launch" data-i="play">Launch</button></div>
+<div class="controls">
+<input aria-label="Lesson position" id="seek" type="range" value="0" min="0" step=".1">
+<div class="bar">
+<button id="play" aria-label="Play lesson" title="Play or pause"></button>
+<button id="back" data-i="back" title="Back 10 seconds" aria-label="Back 10 seconds"></button>
+<button id="next" data-i="forward" title="Forward 10 seconds" aria-label="Forward 10 seconds"></button>
+<span class="time"><span id="cur"></span> <em>/</em> <span id="total"></span></span>
+<span class="space"></span>
+<button id="sound" title="Device voice" aria-label="Device voice"></button>
+<button id="speed" title="Playback speed">1×</button>
+<button id="expand" data-i="expand" title="Focus mode" aria-label="Focus mode"></button>
+</div></div>
+</section>
+<section class="card transcript">
+<div class="between"><h2 data-i="wave">Explanation</h2><div><button id="language">Hinglish <i data-i="down"></i></button><button id="repeat" data-i="repeat" title="Replay this line" aria-label="Replay this line"></button></div></div>
+<p id="words"></p>
+<div id="lines"></div>
+</section>
+</div>
+<aside>
+<section class="card outlineList">
+<div class="between"><h2>Lesson outline</h2><span id="count"></span></div>
+<div class="track"><div></div></div>
+<div id="steps"></div>
+<a class="practiceLink" href="#practice" data-i="target">Practice questions <i data-i="right"></i></a>
+</section>
+<section class="card tutor">
+<h2 data-i="spark">Ask tutor</h2>
+<p>Pick a board label or type your doubt.</p>
+<form id="ask"><input aria-label="Your question" id="doubt" placeholder="Ask about this lesson…" required maxlength="300" autocomplete="off"><button title="Ask tutor" aria-label="Ask tutor" data-i="send"></button></form>
+<div id="suggest"></div>
+</section>
+</aside>
+</div>
+</section>
+<section id="other" hidden></section>
+</main>
+<dialog id="panel" aria-labelledby="panelTitle"><div class="between"><h2 id="panelTitle"></h2><button id="close" aria-label="Close" data-i="close"></button></div><div id="body"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Open the curriculum folder for text lessons, or enable JavaScript for the interactive board.</noscript>
+</body>
+</html>

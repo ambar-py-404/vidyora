@@ -1,0 +1,451 @@
+date_ist,shift,subject,printed_number,question_id,format,pdf_locator_start,key_pdf_page,key_type,main_unit,skill
+2026-04-02,1,Maths,1,6911211,MCQ,1,1,option,2,Root sums
+2026-04-02,1,Maths,2,6911212,MCQ,1,1,option,2,Real and imaginary parts
+2026-04-02,1,Maths,3,6911213,MCQ,2,1,option,3,Linear system
+2026-04-02,1,Maths,4,6911214,MCQ,2,1,option,3,Matrix polynomials
+2026-04-02,1,Maths,5,6911215,MCQ,3,1,option,6,Common AP terms
+2026-04-02,1,Maths,6,6911216,MCQ,3,1,option,4,Repeated digits
+2026-04-02,1,Maths,7,6911217,MCQ,3,1,option,5,Binomial identities
+2026-04-02,1,Maths,8,6911218,MCQ,4,1,option,13,Grouped mean
+2026-04-02,1,Maths,9,6911219,MCQ,4,1,option,10,Triangle midpoints
+2026-04-02,1,Maths,10,69112110,MCQ,4,1,option,10,Ellipse parameters
+2026-04-02,1,Maths,11,69112111,MCQ,5,1,option,14,Angle products
+2026-04-02,1,Maths,12,69112112,MCQ,5,1,option,14,Trig solution count
+2026-04-02,1,Maths,13,69112113,MCQ,5,1,option,11,Intersecting lines
+2026-04-02,1,Maths,14,69112114,MCQ,6,1,option,12,Vector maximum
+2026-04-02,1,Maths,15,69112115,MCQ,6,1,option,11,Foot on line
+2026-04-02,1,Maths,16,69112116,MCQ,7,1,option,7,Limit parameters
+2026-04-02,1,Maths,17,69112117,MCQ,7,1,option,9,Initial value
+2026-04-02,1,Maths,18,69112118,MCQ,7,1,option,7,Critical points
+2026-04-02,1,Maths,19,69112119,MCQ,8,1,option,8,Floor integral
+2026-04-02,1,Maths,20,69112120,MCQ,8,1,option,9,Solution curve
+2026-04-02,1,Maths,21,69112121,SA,9,1,numeric,1,Function domain
+2026-04-02,1,Maths,22,69112122,SA,9,1,numeric,6,Partial sums
+2026-04-02,1,Maths,23,69112123,SA,9,1,numeric,13,Probability with quadratics
+2026-04-02,1,Maths,24,69112124,SA,9,1,numeric,10,Circle chord
+2026-04-02,1,Maths,25,69112125,SA,10,1,numeric,8,Inverse graphs
+2026-04-02,1,Chemistry,51,69112151,MCQ,20,1,option,1,Reaction yield
+2026-04-02,1,Chemistry,52,69112152,MCQ,20,1,option,2,Ionisation energy
+2026-04-02,1,Chemistry,53,69112153,MCQ,21,1,option,3,Bond lengths
+2026-04-02,1,Chemistry,54,69112154,MCQ,21,1,option,4,Reaction enthalpy
+2026-04-02,1,Chemistry,55,69112155,MCQ,22,1,option,5,Freezing point
+2026-04-02,1,Chemistry,56,69112156,MCQ,22,1,option,6,Solubility products
+2026-04-02,1,Chemistry,57,69112157,MCQ,22,1,option,7,Cell direction
+2026-04-02,1,Chemistry,58,69112158,MCQ,23,1,option,8,Completion times
+2026-04-02,1,Chemistry,59,69112159,MCQ,23,1,option,9,Ionisation trends
+2026-04-02,1,Chemistry,60,69112160,MCQ,24,1,option,10,Halogen tests
+2026-04-02,1,Chemistry,61,69112161,MCQ,24,1,option,11,Dichromate colour
+2026-04-02,1,Chemistry,62,69112162,MCQ,24,1,option,12,Crystal field splitting
+2026-04-02,1,Chemistry,63,69112163,MCQ,25,1,option,13,Separation
+2026-04-02,1,Chemistry,64,69112164,MCQ,25,1,option,16,Substitution
+2026-04-02,1,Chemistry,65,69112165,MCQ,26,1,option,14,Naming priority
+2026-04-02,1,Chemistry,66,69112166,MCQ,26,1,option,14,Electrophilic attack
+2026-04-02,1,Chemistry,67,69112167,MCQ,26,1,option,20,Reagent tests
+2026-04-02,1,Chemistry,68,69112168,MCQ,27,1,option,14,Aromaticity
+2026-04-02,1,Chemistry,69,69112169,MCQ,28,1,option,19,Vitamins
+2026-04-02,1,Chemistry,70,69112170,MCQ,28,1,option,20,Salt clues
+2026-04-02,1,Chemistry,71,69112171,SA,29,1,numeric,12,Hydrate stoichiometry
+2026-04-02,1,Chemistry,72,69112172,SA,29,1,numeric,15,Chlorination
+2026-04-02,1,Chemistry,73,69112173,SA,29,1,numeric,15,Combustion
+2026-04-02,1,Chemistry,74,69112174,SA,29,1,numeric,8,Arrhenius
+2026-04-02,1,Chemistry,75,69112175,SA,30,1,numeric,4,Phase transition
+2026-04-02,2,Maths,1,691121151,MCQ,1,2,option,2,Transformed roots
+2026-04-02,2,Maths,2,691121152,MCQ,1,2,option,2,Complex locus
+2026-04-02,2,Maths,3,691121153,MCQ,2,2,option,3,Consistency
+2026-04-02,2,Maths,4,691121154,MCQ,2,2,option,6,AP and GP
+2026-04-02,2,Maths,5,691121155,MCQ,2,2,option,6,Cube sums
+2026-04-02,2,Maths,6,691121156,MCQ,3,2,option,5,Combinations
+2026-04-02,2,Maths,7,691121157,MCQ,3,2,option,4,Triangle count
+2026-04-02,2,Maths,8,691121158,MCQ,3,2,option,13,Repeated tosses
+2026-04-02,2,Maths,9,691121159,MCQ,4,2,option,13,Variance
+2026-04-02,2,Maths,10,691121160,MCQ,4,2,option,10,Circle chord
+2026-04-02,2,Maths,11,691121161,MCQ,4,2,option,10,Hyperbola
+2026-04-02,2,Maths,12,691121162,MCQ,5,2,option,10,Parabola vertex
+2026-04-02,2,Maths,13,691121163,MCQ,5,2,option,14,Trig range
+2026-04-02,2,Maths,14,691121164,MCQ,5,2,option,12,Scalar product
+2026-04-02,2,Maths,15,691121165,MCQ,6,2,option,11,Projection
+2026-04-02,2,Maths,16,691121166,MCQ,6,2,option,12,Vector angles
+2026-04-02,2,Maths,17,691121167,MCQ,7,2,option,8,Trig integral
+2026-04-02,2,Maths,18,691121168,MCQ,7,2,option,7,Extrema
+2026-04-02,2,Maths,19,691121169,MCQ,7,2,option,8,Partial fractions
+2026-04-02,2,Maths,20,691121170,MCQ,8,2,option,9,Initial value
+2026-04-02,2,Maths,21,691121171,SA,8,2,numeric,1,Relations
+2026-04-02,2,Maths,22,691121172,SA,9,2,numeric,3,Trace
+2026-04-02,2,Maths,23,691121173,SA,9,2,numeric,10,Locus
+2026-04-02,2,Maths,24,691121174,SA,9,2,numeric,8,Area
+2026-04-02,2,Maths,25,691121175,SA,9,2,numeric,7,Discontinuities
+2026-04-02,2,Chemistry,51,691121201,MCQ,20,2,option,1,Combustion
+2026-04-02,2,Chemistry,52,691121202,MCQ,20,2,option,6,Dibasic acid
+2026-04-02,2,Chemistry,53,691121203,MCQ,20,2,option,3,Shape
+2026-04-02,2,Chemistry,54,691121204,MCQ,21,2,option,4,Cyclic work
+2026-04-02,2,Chemistry,55,691121205,MCQ,21,2,option,5,Osmosis
+2026-04-02,2,Chemistry,56,691121206,MCQ,22,2,option,6,Titration
+2026-04-02,2,Chemistry,57,691121207,MCQ,22,2,option,8,Rate law
+2026-04-02,2,Chemistry,58,691121208,MCQ,23,2,option,9,Oxides
+2026-04-02,2,Chemistry,59,691121209,MCQ,23,2,option,9,Ionisation
+2026-04-02,2,Chemistry,60,691121210,MCQ,23,2,option,11,Transition metals
+2026-04-02,2,Chemistry,61,691121211,MCQ,24,2,option,12,Isomerism
+2026-04-02,2,Chemistry,62,691121212,MCQ,24,2,option,13,Element analysis
+2026-04-02,2,Chemistry,63,691121213,MCQ,24,2,option,14,Carbocations
+2026-04-02,2,Chemistry,64,691121214,MCQ,25,2,option,15,Alkane inference
+2026-04-02,2,Chemistry,65,691121215,MCQ,25,2,option,16,Halide reactivity
+2026-04-02,2,Chemistry,66,691121216,MCQ,26,2,option,17,Oxidation
+2026-04-02,2,Chemistry,67,691121217,MCQ,26,2,option,17,Hydrolysis
+2026-04-02,2,Chemistry,68,691121218,MCQ,27,2,option,18,Diazonium sequence
+2026-04-02,2,Chemistry,69,691121219,MCQ,28,2,option,19,Hormone
+2026-04-02,2,Chemistry,70,691121220,MCQ,28,2,option,20,Bead test
+2026-04-02,2,Chemistry,71,691121221,SA,29,2,numeric,2,Photon energy
+2026-04-02,2,Chemistry,72,691121222,SA,29,2,numeric,8,Gas reaction
+2026-04-02,2,Chemistry,73,691121223,SA,30,2,numeric,7,Potentials
+2026-04-02,2,Chemistry,74,691121224,SA,30,2,numeric,11,Paramagnetism
+2026-04-02,2,Chemistry,75,691121225,SA,30,2,numeric,18,Amine sequence
+2026-04-04,1,Maths,1,695278226,MCQ,1,3,option,1,Domain
+2026-04-04,1,Maths,2,695278227,MCQ,1,3,option,1,Modulus intervals
+2026-04-04,1,Maths,3,695278228,MCQ,2,3,option,2,Argument
+2026-04-04,1,Maths,4,695278229,MCQ,2,3,option,4,Function count
+2026-04-04,1,Maths,5,695278230,MCQ,2,3,option,3,Matrix equation
+2026-04-04,1,Maths,6,695278231,MCQ,3,3,option,3,Adjoint
+2026-04-04,1,Maths,7,695278232,MCQ,3,3,option,6,AP
+2026-04-04,1,Maths,8,695278233,MCQ,3,3,option,4,Arrangements
+2026-04-04,1,Maths,9,695278234,MCQ,3,3,option,5,Coefficients
+2026-04-04,1,Maths,10,695278235,MCQ,4,3,option,13,Mean deviation
+2026-04-04,1,Maths,11,695278236,MCQ,4,3,option,10,Bisector
+2026-04-04,1,Maths,12,695278237,MCQ,4,3,option,10,Triangle centres
+2026-04-04,1,Maths,13,695278238,MCQ,5,3,option,10,Chords
+2026-04-04,1,Maths,14,695278239,MCQ,5,3,option,11,Transversal
+2026-04-04,1,Maths,15,695278240,MCQ,5,3,option,11,Distance
+2026-04-04,1,Maths,16,695278241,MCQ,5,3,option,7,Derivative
+2026-04-04,1,Maths,17,695278242,MCQ,6,3,option,7,Polynomial derivatives
+2026-04-04,1,Maths,18,695278243,MCQ,6,3,option,8,Region
+2026-04-04,1,Maths,19,695278244,MCQ,6,3,option,8,Floor integral
+2026-04-04,1,Maths,20,695278245,MCQ,7,3,option,9,Separable
+2026-04-04,1,Maths,21,695278246,SA,7,3,numeric,13,Overlapping tosses
+2026-04-04,1,Maths,22,695278247,SA,8,3,numeric,10,Conic intersection
+2026-04-04,1,Maths,23,695278248,SA,8,3,numeric,14,Angle identities
+2026-04-04,1,Maths,24,695278249,SA,8,3,numeric,12,Vector series
+2026-04-04,1,Maths,25,695278250,SA,8,3,numeric,7,Differentiability
+2026-04-04,1,Chemistry,51,695278276,MCQ,18,3,option,1,Molecules
+2026-04-04,1,Chemistry,52,695278277,MCQ,18,3,option,2,Spectra
+2026-04-04,1,Chemistry,53,695278278,MCQ,19,3,option,2,Quantum numbers
+2026-04-04,1,Chemistry,54,695278279,MCQ,19,3,option,4,Heat capacities
+2026-04-04,1,Chemistry,55,695278280,MCQ,19,3,option,6,Scaled equilibrium
+2026-04-04,1,Chemistry,56,695278281,MCQ,20,3,option,7,Oxidation
+2026-04-04,1,Chemistry,57,695278282,MCQ,20,3,option,8,First order
+2026-04-04,1,Chemistry,58,695278283,MCQ,20,3,option,9,Element group
+2026-04-04,1,Chemistry,59,695278284,MCQ,20,3,option,3,Covalency
+2026-04-04,1,Chemistry,60,695278285,MCQ,21,3,option,11,Oxidation states
+2026-04-04,1,Chemistry,61,695278286,MCQ,21,3,option,11,Dichromate
+2026-04-04,1,Chemistry,62,695278287,MCQ,22,3,option,12,Magnetic moment
+2026-04-04,1,Chemistry,63,695278288,MCQ,22,3,option,14,Inductive effect
+2026-04-04,1,Chemistry,64,695278289,MCQ,22,3,option,15,Ozonolysis
+2026-04-04,1,Chemistry,65,695278290,MCQ,23,3,option,16,Reagent matching
+2026-04-04,1,Chemistry,66,695278291,MCQ,23,3,option,17,Organic acidity
+2026-04-04,1,Chemistry,67,695278292,MCQ,24,3,option,18,Diazonium
+2026-04-04,1,Chemistry,68,695278293,MCQ,24,3,option,19,Maltose
+2026-04-04,1,Chemistry,69,695278294,MCQ,25,3,option,19,Amino acids
+2026-04-04,1,Chemistry,70,695278295,MCQ,26,3,option,20,Indicator colour
+2026-04-04,1,Chemistry,71,695278296,SA,26,3,numeric,3,Electron pairs
+2026-04-04,1,Chemistry,72,695278297,SA,27,3,numeric,15,Aromatic substitution
+2026-04-04,1,Chemistry,73,695278298,SA,27,3,numeric,13,Halogen analysis
+2026-04-04,1,Chemistry,74,695278299,SA,27,3,numeric,6,Buffer
+2026-04-04,1,Chemistry,75,695278300,SA,28,3,numeric,5,Vapour pressure
+2026-04-04,2,Maths,1,695278376,MCQ,1,4,option,1,Inverse
+2026-04-04,2,Maths,2,695278377,MCQ,1,4,option,2,Root modulus
+2026-04-04,2,Maths,3,695278378,MCQ,2,4,option,3,Systems
+2026-04-04,2,Maths,4,695278379,MCQ,2,4,option,2,Conjugate roots
+2026-04-04,2,Maths,5,695278380,MCQ,2,4,option,2,Positive roots
+2026-04-04,2,Maths,6,695278381,MCQ,3,4,option,3,Determinant
+2026-04-04,2,Maths,7,695278382,MCQ,3,4,option,6,Infinite series
+2026-04-04,2,Maths,8,695278383,MCQ,3,4,option,13,Spread
+2026-04-04,2,Maths,9,695278384,MCQ,4,4,option,5,Constant term
+2026-04-04,2,Maths,10,695278385,MCQ,4,4,option,10,Ellipse
+2026-04-04,2,Maths,11,695278386,MCQ,4,4,option,10,Hyperbola
+2026-04-04,2,Maths,12,695278387,MCQ,5,4,option,14,Trig maximum
+2026-04-04,2,Maths,13,695278388,MCQ,5,4,option,11,Skew lines
+2026-04-04,2,Maths,14,695278389,MCQ,5,4,option,11,Reflection
+2026-04-04,2,Maths,15,695278390,MCQ,6,4,option,12,Cross product
+2026-04-04,2,Maths,16,695278391,MCQ,6,4,option,1,Functional equation
+2026-04-04,2,Maths,17,695278392,MCQ,6,4,option,4,Integer triples
+2026-04-04,2,Maths,18,695278393,MCQ,7,4,option,8,Parabola area
+2026-04-04,2,Maths,19,695278394,MCQ,7,4,option,9,Linear equation
+2026-04-04,2,Maths,20,695278395,MCQ,7,4,option,8,Definite integral
+2026-04-04,2,Maths,21,695278396,SA,8,4,numeric,13,Random dates
+2026-04-04,2,Maths,22,695278397,SA,8,4,numeric,7,Composite continuity
+2026-04-04,2,Maths,23,695278398,SA,9,4,numeric,10,Angle bisector
+2026-04-04,2,Maths,24,695278399,SA,9,4,numeric,10,Parabola locus
+2026-04-04,2,Maths,25,695278400,SA,9,4,numeric,8,Integral equation
+2026-04-04,2,Chemistry,51,695278426,MCQ,19,4,option,1,Atom counts
+2026-04-04,2,Chemistry,52,695278427,MCQ,19,4,option,2,Bohr radius
+2026-04-04,2,Chemistry,53,695278428,MCQ,20,4,option,3,Antibonding
+2026-04-04,2,Chemistry,54,695278429,MCQ,20,4,option,5,Osmosis
+2026-04-04,2,Chemistry,55,695278430,MCQ,21,4,option,6,Half neutralisation
+2026-04-04,2,Chemistry,56,695278431,MCQ,21,4,option,14,Mechanisms
+2026-04-04,2,Chemistry,57,695278432,MCQ,22,4,option,9,Ionisation
+2026-04-04,2,Chemistry,58,695278433,MCQ,22,4,option,10,Group 13
+2026-04-04,2,Chemistry,59,695278434,MCQ,22,4,option,11,Orbital occupation
+2026-04-04,2,Chemistry,60,695278435,MCQ,23,4,option,12,Splitting
+2026-04-04,2,Chemistry,61,695278436,MCQ,23,4,option,14,Structures
+2026-04-04,2,Chemistry,62,695278437,MCQ,24,4,option,11,Oxidation states
+2026-04-04,2,Chemistry,63,695278438,MCQ,24,4,option,8,Rate graph
+2026-04-04,2,Chemistry,64,695278439,MCQ,25,4,option,15,Alkene sequence
+2026-04-04,2,Chemistry,65,695278440,MCQ,25,4,option,14,Stereochemistry
+2026-04-04,2,Chemistry,66,695278441,MCQ,25,4,option,17,Phenol acidity
+2026-04-04,2,Chemistry,67,695278442,MCQ,26,4,option,14,Conjugate acids
+2026-04-04,2,Chemistry,68,695278443,MCQ,27,4,option,19,Sugars
+2026-04-04,2,Chemistry,69,695278444,MCQ,28,4,option,20,Salt group
+2026-04-04,2,Chemistry,70,695278445,MCQ,28,4,option,20,Compound tests
+2026-04-04,2,Chemistry,71,695278446,SA,29,4,numeric,4,Calorimetry
+2026-04-04,2,Chemistry,72,695278447,SA,29,4,numeric,6,Dissociation
+2026-04-04,2,Chemistry,73,695278448,SA,30,4,numeric,7,Cell emf
+2026-04-04,2,Chemistry,74,695278449,SA,30,4,numeric,8,First order
+2026-04-04,2,Chemistry,75,695278450,SA,30,4,numeric,13,Sulphur analysis
+2026-04-05,1,Maths,1,695278301,MCQ,1,5,option,2,Root powers
+2026-04-05,1,Maths,2,695278302,MCQ,1,5,option,6,AP squares
+2026-04-05,1,Maths,3,695278303,MCQ,2,5,option,3,Matrix images
+2026-04-05,1,Maths,4,695278304,MCQ,2,5,option,3,Infinite solutions
+2026-04-05,1,Maths,5,695278305,MCQ,2,5,option,6,Telescoping
+2026-04-05,1,Maths,6,695278306,MCQ,3,5,option,14,Half angles
+2026-04-05,1,Maths,7,695278307,MCQ,3,5,option,13,Conditional
+2026-04-05,1,Maths,8,695278308,MCQ,3,5,option,13,Mean deviation
+2026-04-05,1,Maths,9,695278309,MCQ,4,5,option,10,Ellipse
+2026-04-05,1,Maths,10,695278310,MCQ,4,5,option,10,Distance maximum
+2026-04-05,1,Maths,11,695278311,MCQ,4,5,option,10,Orthocentre
+2026-04-05,1,Maths,12,695278312,MCQ,5,5,option,14,Trig range
+2026-04-05,1,Maths,13,695278313,MCQ,5,5,option,11,Point to line
+2026-04-05,1,Maths,14,695278314,MCQ,5,5,option,12,Vector constraints
+2026-04-05,1,Maths,15,695278315,MCQ,5,5,option,11,Intersection
+2026-04-05,1,Maths,16,695278316,MCQ,6,5,option,8,Area
+2026-04-05,1,Maths,17,695278317,MCQ,6,5,option,7,Trig limit
+2026-04-05,1,Maths,18,695278318,MCQ,6,5,option,8,Improper integral
+2026-04-05,1,Maths,19,695278319,MCQ,7,5,option,7,Minimum
+2026-04-05,1,Maths,20,695278320,MCQ,7,5,option,8,Trig integral
+2026-04-05,1,Maths,21,695278321,SA,8,5,numeric,4,Function count
+2026-04-05,1,Maths,22,695278322,SA,8,5,numeric,4,Game sequences
+2026-04-05,1,Maths,23,695278323,SA,8,5,numeric,5,Coefficients
+2026-04-05,1,Maths,24,695278324,SA,8,5,numeric,14,Inverse tangent
+2026-04-05,1,Maths,25,695278325,SA,9,5,exception,9,Homogeneous
+2026-04-05,1,Chemistry,51,695278351,MCQ,19,5,option,1,Decomposition
+2026-04-05,1,Chemistry,52,695278352,MCQ,19,5,option,2,Orbital order
+2026-04-05,1,Chemistry,53,695278353,MCQ,20,5,option,2,Uncertainty
+2026-04-05,1,Chemistry,54,695278354,MCQ,20,5,option,5,Mole fraction
+2026-04-05,1,Chemistry,55,695278355,MCQ,20,5,option,6,Solubility
+2026-04-05,1,Chemistry,56,695278356,MCQ,21,5,option,6,pH order
+2026-04-05,1,Chemistry,57,695278357,MCQ,21,5,option,8,Gas kinetics
+2026-04-05,1,Chemistry,58,695278358,MCQ,21,5,option,9,Electronegativity
+2026-04-05,1,Chemistry,59,695278359,MCQ,22,5,option,10,Nitrogen
+2026-04-05,1,Chemistry,60,695278360,MCQ,22,5,option,11,Interstitial compounds
+2026-04-05,1,Chemistry,61,695278361,MCQ,23,5,option,12,Carbonyl bonding
+2026-04-05,1,Chemistry,62,695278362,MCQ,23,5,option,12,Crystal field
+2026-04-05,1,Chemistry,63,695278363,MCQ,23,5,option,14,Carbanions
+2026-04-05,1,Chemistry,64,695278364,MCQ,24,5,option,15,Ozonolysis
+2026-04-05,1,Chemistry,65,695278365,MCQ,25,5,option,15,Alkylation
+2026-04-05,1,Chemistry,66,695278366,MCQ,25,5,option,16,Halide substitution
+2026-04-05,1,Chemistry,67,695278367,MCQ,26,5,option,17,Alcohol conversion
+2026-04-05,1,Chemistry,68,695278368,MCQ,27,5,option,18,Basicity
+2026-04-05,1,Chemistry,69,695278369,MCQ,27,5,option,19,Glucose
+2026-04-05,1,Chemistry,70,695278370,MCQ,28,5,option,20,Standards
+2026-04-05,1,Chemistry,71,695278371,SA,28,5,numeric,3,Hybridisation
+2026-04-05,1,Chemistry,72,695278372,SA,29,5,exception,13,Sulphur analysis
+2026-04-05,1,Chemistry,73,695278373,SA,29,5,numeric,17,Phenol
+2026-04-05,1,Chemistry,74,695278374,SA,29,5,numeric,6,Equilibrium graph
+2026-04-05,1,Chemistry,75,695278375,SA,29,5,numeric,8,Half life
+2026-04-05,2,Maths,1,691121451,MCQ,1,6,option,2,GP roots
+2026-04-05,2,Maths,2,691121452,MCQ,1,6,option,2,Complex roots
+2026-04-05,2,Maths,3,691121453,MCQ,2,6,option,3,Determinant
+2026-04-05,2,Maths,4,691121454,MCQ,2,6,option,3,Matrix action
+2026-04-05,2,Maths,5,691121455,MCQ,3,6,option,6,Series
+2026-04-05,2,Maths,6,691121456,MCQ,3,6,option,6,Arithmetic means
+2026-04-05,2,Maths,7,691121457,MCQ,3,6,option,5,Coefficient
+2026-04-05,2,Maths,8,691121458,MCQ,4,6,option,13,Total probability
+2026-04-05,2,Maths,9,691121459,MCQ,4,6,option,4,Selection
+2026-04-05,2,Maths,10,691121460,MCQ,4,6,option,13,Weighted median
+2026-04-05,2,Maths,11,691121461,MCQ,5,6,option,10,Circle and parabola
+2026-04-05,2,Maths,12,691121462,MCQ,5,6,option,10,Parabola chord
+2026-04-05,2,Maths,13,691121463,MCQ,5,6,option,10,Hyperbola
+2026-04-05,2,Maths,14,691121464,MCQ,6,6,option,11,Centroid
+2026-04-05,2,Maths,15,691121465,MCQ,6,6,option,11,Reflection
+2026-04-05,2,Maths,16,691121466,MCQ,6,6,option,12,Vector division
+2026-04-05,2,Maths,17,691121467,MCQ,7,6,option,7,Limit
+2026-04-05,2,Maths,18,691121468,MCQ,7,6,option,8,Definite integral
+2026-04-05,2,Maths,19,691121469,MCQ,7,6,option,8,Integral function
+2026-04-05,2,Maths,20,691121470,MCQ,8,6,option,7,Equal derivatives
+2026-04-05,2,Maths,21,691121471,SA,8,6,numeric,1,Relations
+2026-04-05,2,Maths,22,691121472,SA,9,6,numeric,10,Reflection
+2026-04-05,2,Maths,23,691121473,SA,9,6,numeric,14,Trig equations
+2026-04-05,2,Maths,24,691121474,SA,9,6,numeric,8,Bounded area
+2026-04-05,2,Maths,25,691121475,SA,9,6,numeric,9,Linear equation
+2026-04-05,2,Chemistry,51,691121501,MCQ,20,6,option,1,Limiting reactant
+2026-04-05,2,Chemistry,52,691121502,MCQ,20,6,option,2,Orbital energy
+2026-04-05,2,Chemistry,53,691121503,MCQ,21,6,option,3,Bond length
+2026-04-05,2,Chemistry,54,691121504,MCQ,21,6,option,4,Gibbs energy
+2026-04-05,2,Chemistry,55,691121505,MCQ,22,6,option,4,Heat capacity
+2026-04-05,2,Chemistry,56,691121506,MCQ,22,6,option,6,Gas equilibrium
+2026-04-05,2,Chemistry,57,691121507,MCQ,23,6,option,7,Cell potential
+2026-04-05,2,Chemistry,58,691121508,MCQ,23,6,option,9,Oxides
+2026-04-05,2,Chemistry,59,691121509,MCQ,24,6,option,10,Group compounds
+2026-04-05,2,Chemistry,60,691121510,MCQ,24,6,option,11,Atomisation
+2026-04-05,2,Chemistry,61,691121511,MCQ,24,6,option,12,Complex stability
+2026-04-05,2,Chemistry,62,691121512,MCQ,25,6,option,13,Purification
+2026-04-05,2,Chemistry,63,691121513,MCQ,25,6,option,15,Alkene stability
+2026-04-05,2,Chemistry,64,691121514,MCQ,26,6,option,14,Naming
+2026-04-05,2,Chemistry,65,691121515,MCQ,26,6,option,17,Hydrolysis
+2026-04-05,2,Chemistry,66,691121516,MCQ,27,6,option,17,Condensation
+2026-04-05,2,Chemistry,67,691121517,MCQ,27,6,option,18,Amines
+2026-04-05,2,Chemistry,68,691121518,MCQ,28,6,option,19,Protein structure
+2026-04-05,2,Chemistry,69,691121519,MCQ,28,6,option,19,Carbohydrates
+2026-04-05,2,Chemistry,70,691121520,MCQ,28,6,option,20,Gas indicator
+2026-04-05,2,Chemistry,71,691121521,SA,29,6,numeric,12,Spin state
+2026-04-05,2,Chemistry,72,691121522,SA,29,6,numeric,15,Hydrocarbon sequence
+2026-04-05,2,Chemistry,73,691121523,SA,30,6,numeric,5,Osmosis
+2026-04-05,2,Chemistry,74,691121524,SA,30,6,numeric,7,Conductivity
+2026-04-05,2,Chemistry,75,691121525,SA,30,6,numeric,8,Half life graph
+2026-04-06,1,Maths,1,6952782136,MCQ,1,7,option,1,Inverse sine domain
+2026-04-06,1,Maths,2,6952782137,MCQ,1,7,option,2,Root ratio
+2026-04-06,1,Maths,3,6952782138,MCQ,2,7,option,2,Root bounds
+2026-04-06,1,Maths,4,6952782139,MCQ,2,7,option,2,Complex solutions
+2026-04-06,1,Maths,5,6952782140,MCQ,2,7,option,6,Alternating cubes
+2026-04-06,1,Maths,6,6952782141,MCQ,3,7,option,6,AP and GP
+2026-04-06,1,Maths,7,6952782142,MCQ,3,7,option,4,Word count
+2026-04-06,1,Maths,8,6952782143,MCQ,3,7,option,5,Middle terms
+2026-04-06,1,Maths,9,6952782144,MCQ,4,7,option,13,Standard deviation
+2026-04-06,1,Maths,10,6952782145,MCQ,4,7,option,13,Coin selection
+2026-04-06,1,Maths,11,6952782146,MCQ,4,7,option,10,Hyperbola
+2026-04-06,1,Maths,12,6952782147,MCQ,4,7,option,10,Parabola chord
+2026-04-06,1,Maths,13,6952782148,MCQ,5,7,option,14,Inverse tangent
+2026-04-06,1,Maths,14,6952782149,MCQ,5,7,option,14,Equation
+2026-04-06,1,Maths,15,6952782150,MCQ,5,7,option,11,Reflection
+2026-04-06,1,Maths,16,6952782151,MCQ,6,7,option,11,Common normal
+2026-04-06,1,Maths,17,6952782152,MCQ,6,7,option,7,Trig limit
+2026-04-06,1,Maths,18,6952782153,MCQ,7,7,option,8,Symmetry
+2026-04-06,1,Maths,19,6952782154,MCQ,7,7,option,8,Area
+2026-04-06,1,Maths,20,6952782155,MCQ,7,7,option,1,Bijections
+2026-04-06,1,Maths,21,6952782156,SA,8,7,numeric,3,Matrix identity
+2026-04-06,1,Maths,22,6952782157,SA,8,7,numeric,10,Circle chord
+2026-04-06,1,Maths,23,6952782158,SA,8,7,numeric,12,Vector products
+2026-04-06,1,Maths,24,6952782159,SA,9,7,numeric,14,Trig extrema
+2026-04-06,1,Maths,25,6952782160,SA,9,7,numeric,9,Initial value
+2026-04-06,1,Chemistry,51,6952782186,MCQ,18,7,option,1,Empirical formula
+2026-04-06,1,Chemistry,52,6952782187,MCQ,19,7,option,2,Spectral limits
+2026-04-06,1,Chemistry,53,6952782188,MCQ,19,7,option,2,Nodes
+2026-04-06,1,Chemistry,54,6952782189,MCQ,19,7,option,3,Lewis structures
+2026-04-06,1,Chemistry,55,6952782190,MCQ,20,7,option,4,Expansion work
+2026-04-06,1,Chemistry,56,6952782191,MCQ,20,7,option,5,Vapour pressure
+2026-04-06,1,Chemistry,57,6952782192,MCQ,20,7,option,6,Partial pressure
+2026-04-06,1,Chemistry,58,6952782193,MCQ,21,7,option,7,Conductance
+2026-04-06,1,Chemistry,59,6952782194,MCQ,21,7,option,10,Aluminium
+2026-04-06,1,Chemistry,60,6952782195,MCQ,22,7,option,11,Transition chemistry
+2026-04-06,1,Chemistry,61,6952782196,MCQ,22,7,option,12,Splitting
+2026-04-06,1,Chemistry,62,6952782197,MCQ,23,7,option,12,Tetrahedral levels
+2026-04-06,1,Chemistry,63,6952782198,MCQ,23,7,option,13,Chromatography
+2026-04-06,1,Chemistry,64,6952782199,MCQ,24,7,option,14,Metamerism
+2026-04-06,1,Chemistry,65,6952782200,MCQ,24,7,option,15,Methane
+2026-04-06,1,Chemistry,66,6952782201,MCQ,24,7,option,16,Allylic halide
+2026-04-06,1,Chemistry,67,6952782202,MCQ,25,7,option,17,Alcohol sequence
+2026-04-06,1,Chemistry,68,6952782203,MCQ,25,7,option,18,Boiling points
+2026-04-06,1,Chemistry,69,6952782204,MCQ,26,7,option,19,Vitamins
+2026-04-06,1,Chemistry,70,6952782205,MCQ,26,7,option,20,Amino acid tests
+2026-04-06,1,Chemistry,71,6952782206,SA,27,7,numeric,9,Ionisation
+2026-04-06,1,Chemistry,72,6952782207,SA,27,7,numeric,18,Azo product
+2026-04-06,1,Chemistry,73,6952782208,SA,27,7,numeric,17,Phenol yield
+2026-04-06,1,Chemistry,74,6952782209,SA,28,7,numeric,8,Sucrose kinetics
+2026-04-06,1,Chemistry,75,6952782210,SA,28,7,numeric,4,Entropy
+2026-04-06,2,Maths,1,6911211201,MCQ,1,8,option,1,Rational function
+2026-04-06,2,Maths,2,6911211202,MCQ,1,8,option,2,Root extrema
+2026-04-06,2,Maths,3,6911211203,MCQ,2,8,option,2,Complex powers
+2026-04-06,2,Maths,4,6911211204,MCQ,2,8,option,3,Consistency
+2026-04-06,2,Maths,5,6911211205,MCQ,3,8,option,3,Matrix powers
+2026-04-06,2,Maths,6,6911211206,MCQ,3,8,option,6,Squares
+2026-04-06,2,Maths,7,6911211207,MCQ,3,8,option,4,Floor choices
+2026-04-06,2,Maths,8,6911211208,MCQ,4,8,option,13,Mean variance
+2026-04-06,2,Maths,9,6911211209,MCQ,4,8,option,13,Pair draws
+2026-04-06,2,Maths,10,6911211210,MCQ,4,8,option,10,Circle
+2026-04-06,2,Maths,11,6911211211,MCQ,5,8,option,10,Conics
+2026-04-06,2,Maths,12,6911211212,MCQ,5,8,option,10,Ellipse locus
+2026-04-06,2,Maths,13,6911211213,MCQ,6,8,option,14,Inverse angles
+2026-04-06,2,Maths,14,6911211214,MCQ,6,8,option,11,Skew distance
+2026-04-06,2,Maths,15,6911211215,MCQ,6,8,option,12,Triangle area
+2026-04-06,2,Maths,16,6911211216,MCQ,7,8,option,7,Limit
+2026-04-06,2,Maths,17,6911211217,MCQ,7,8,option,3,Singular matrix
+2026-04-06,2,Maths,18,6911211218,MCQ,7,8,option,8,Integral function
+2026-04-06,2,Maths,19,6911211219,MCQ,8,8,option,8,Area
+2026-04-06,2,Maths,20,6911211220,MCQ,8,8,option,8,Symmetry
+2026-04-06,2,Maths,21,6911211221,SA,9,8,numeric,1,Transitive closure
+2026-04-06,2,Maths,22,6911211222,SA,9,8,numeric,5,Expansion
+2026-04-06,2,Maths,23,6911211223,SA,9,8,numeric,10,Chord
+2026-04-06,2,Maths,24,6911211224,SA,10,8,numeric,11,Reflection
+2026-04-06,2,Maths,25,6911211225,SA,10,8,numeric,7,Composite discontinuity
+2026-04-06,2,Chemistry,51,6911211251,MCQ,21,8,option,1,Atom count
+2026-04-06,2,Chemistry,52,6911211252,MCQ,21,8,option,2,Bohr radius
+2026-04-06,2,Chemistry,53,6911211253,MCQ,22,8,option,3,Octet
+2026-04-06,2,Chemistry,54,6911211254,MCQ,22,8,option,4,Isothermal
+2026-04-06,2,Chemistry,55,6911211255,MCQ,23,8,option,5,Membrane
+2026-04-06,2,Chemistry,56,6911211256,MCQ,23,8,option,6,Dissociation
+2026-04-06,2,Chemistry,57,6911211257,MCQ,24,8,option,7,Half cells
+2026-04-06,2,Chemistry,58,6911211258,MCQ,24,8,option,9,Ionisation
+2026-04-06,2,Chemistry,59,6911211259,MCQ,25,8,option,10,Main group
+2026-04-06,2,Chemistry,60,6911211260,MCQ,25,8,option,11,Ionisation
+2026-04-06,2,Chemistry,61,6911211261,MCQ,25,8,option,12,Geometry
+2026-04-06,2,Chemistry,62,6911211262,MCQ,26,8,option,13,Purification
+2026-04-06,2,Chemistry,63,6911211263,MCQ,26,8,option,14,Bond cleavage
+2026-04-06,2,Chemistry,64,6911211264,MCQ,27,8,option,17,Carbonyl sequence
+2026-04-06,2,Chemistry,65,6911211265,MCQ,27,8,option,16,Halide sequence
+2026-04-06,2,Chemistry,66,6911211266,MCQ,27,8,option,17,Ether
+2026-04-06,2,Chemistry,67,6911211267,MCQ,28,8,option,18,Amide sequence
+2026-04-06,2,Chemistry,68,6911211268,MCQ,28,8,option,18,Amine products
+2026-04-06,2,Chemistry,69,6911211269,MCQ,29,8,option,17,Carbonyl reactions
+2026-04-06,2,Chemistry,70,6911211270,MCQ,29,8,option,20,Brown ring
+2026-04-06,2,Chemistry,71,6911211271,SA,30,8,numeric,12,Chloride count
+2026-04-06,2,Chemistry,72,6911211272,SA,30,8,numeric,15,Chlorination
+2026-04-06,2,Chemistry,73,6911211273,SA,30,8,numeric,7,Redox
+2026-04-06,2,Chemistry,74,6911211274,SA,31,8,numeric,6,Gas equilibrium
+2026-04-06,2,Chemistry,75,6911211275,SA,31,8,numeric,8,Activation energy
+2026-04-08,2,Maths,1,691121526,MCQ,1,9,option,1,Relations
+2026-04-08,2,Maths,2,691121527,MCQ,1,9,option,2,Complex geometry
+2026-04-08,2,Maths,3,691121528,MCQ,2,9,option,3,Linear system
+2026-04-08,2,Maths,4,691121529,MCQ,2,9,option,3,Adjoint
+2026-04-08,2,Maths,5,691121530,MCQ,3,9,option,6,Interleaved AP
+2026-04-08,2,Maths,6,691121531,MCQ,3,9,option,13,Total probability
+2026-04-08,2,Maths,7,691121532,MCQ,3,9,option,13,Combined variance
+2026-04-08,2,Maths,8,691121533,MCQ,4,9,option,5,Weighted sum
+2026-04-08,2,Maths,9,691121534,MCQ,4,9,option,4,Distribution
+2026-04-08,2,Maths,10,691121535,MCQ,4,9,option,10,Midpoint locus
+2026-04-08,2,Maths,11,691121536,MCQ,5,9,option,10,Parabola
+2026-04-08,2,Maths,12,691121537,MCQ,5,9,option,14,Inverse trig
+2026-04-08,2,Maths,13,691121538,MCQ,6,9,option,7,Differentiability
+2026-04-08,2,Maths,14,691121539,MCQ,6,9,option,12,Products
+2026-04-08,2,Maths,15,691121540,MCQ,6,9,option,11,Projection
+2026-04-08,2,Maths,16,691121541,MCQ,7,9,option,8,Definite integral
+2026-04-08,2,Maths,17,691121542,MCQ,7,9,option,9,Linear equation
+2026-04-08,2,Maths,18,691121543,MCQ,8,9,option,8,Area
+2026-04-08,2,Maths,19,691121544,MCQ,8,9,option,7,Continuity
+2026-04-08,2,Maths,20,691121545,MCQ,8,9,option,10,Ellipse
+2026-04-08,2,Maths,21,691121546,SA,9,9,numeric,1,Log domain
+2026-04-08,2,Maths,22,691121547,SA,9,9,numeric,8,Trig integral
+2026-04-08,2,Maths,23,691121548,SA,10,9,numeric,11,Common normal
+2026-04-08,2,Maths,24,691121549,SA,10,9,numeric,10,Circle locus
+2026-04-08,2,Maths,25,691121550,SA,10,9,numeric,6,Polynomial series
+2026-04-08,2,Chemistry,51,691121576,MCQ,20,9,option,1,Amount
+2026-04-08,2,Chemistry,52,691121577,MCQ,21,9,option,5,Mole fraction
+2026-04-08,2,Chemistry,53,691121578,MCQ,21,9,option,3,Shapes
+2026-04-08,2,Chemistry,54,691121579,MCQ,22,9,option,5,Colligative properties
+2026-04-08,2,Chemistry,55,691121580,MCQ,22,9,option,6,Equilibrium constants
+2026-04-08,2,Chemistry,56,691121581,MCQ,23,9,option,7,Reduction potential
+2026-04-08,2,Chemistry,57,691121582,MCQ,23,9,option,8,Activation energy
+2026-04-08,2,Chemistry,58,691121583,MCQ,24,9,option,9,Ionisation
+2026-04-08,2,Chemistry,59,691121584,MCQ,24,9,option,10,Hydrides
+2026-04-08,2,Chemistry,60,691121585,MCQ,24,9,option,11,Ion colours
+2026-04-08,2,Chemistry,61,691121586,MCQ,25,9,option,11,Catalysis
+2026-04-08,2,Chemistry,62,691121587,MCQ,25,9,option,13,Distillation
+2026-04-08,2,Chemistry,63,691121588,MCQ,26,9,option,14,Rearrangement
+2026-04-08,2,Chemistry,64,691121589,MCQ,26,9,option,14,Aromaticity
+2026-04-08,2,Chemistry,65,691121590,MCQ,27,9,option,15,Chlorination
+2026-04-08,2,Chemistry,66,691121591,MCQ,27,9,option,16,Boiling points
+2026-04-08,2,Chemistry,67,691121592,MCQ,27,9,option,17,Carbonyl reduction
+2026-04-08,2,Chemistry,68,691121593,MCQ,28,9,option,18,Amides
+2026-04-08,2,Chemistry,69,691121594,MCQ,29,9,option,19,Carbohydrates
+2026-04-08,2,Chemistry,70,691121595,MCQ,29,9,option,20,Amino acid colour
+2026-04-08,2,Chemistry,71,691121596,SA,30,9,numeric,12,Paramagnetism
+2026-04-08,2,Chemistry,72,691121597,SA,30,9,numeric,17,Condensation
+2026-04-08,2,Chemistry,73,691121598,SA,30,9,numeric,2,Radiation
+2026-04-08,2,Chemistry,74,691121599,SA,30,9,numeric,4,Enthalpy
+2026-04-08,2,Chemistry,75,691121600,SA,31,9,numeric,6,Coupled equilibria

@@ -1,0 +1,33 @@
+year,paper,physics_q,pdf_page,format,primary_skill,second_skill,when_to_teach
+2026,1,1,12,single,Rolling constraint,Relative angular speed,After rotation
+2026,1,2,13,single,Coupled coils,Capacitor dynamics,Later
+2026,1,3,13,single,Rolling and loss of contact,Energy balance,After rotation
+2026,1,4,14,single,Lens optics,Refraction,Later
+2026,1,5,15,multi,Hydrogen energy levels,Orbit scaling,Later
+2026,1,6,16,multi,Projectile through a point,Sign of trajectory slope,Kinematics
+2026,1,7,16,multi,Gas cycles,Process constraints,After thermal physics
+2026,1,8,17,multi,Electromagnetic waves,Field directions,Later
+2026,1,9,18,numeric,Buoyant torque,Small oscillations,After oscillations
+2026,1,10,19,numeric,Carnot engines,Energy accounting,After thermal physics
+2026,1,11,19,numeric,Heat conduction,Piston constraints,After thermal physics
+2026,1,12,20,numeric,Magnetic field of rotating charge,Geometry,Later
+2026,1,13,22,matching,Sound propagation,Path difference,After waves
+2026,1,14,23,matching,Optical phenomena,Identifying mechanisms,Later
+2026,1,15,24,matching,Induced emf,Changing overlap area,Later
+2026,1,16,25,matching,Rotational inertia,Axis selection,After rotation
+2026,2,1,10,single,Drift velocity,Carrier density,Later
+2026,2,2,10,single,Radioactive decay,Continuous production,Later
+2026,2,3,10,single,Prism dispersion,Thin prism approximation,Later
+2026,2,4,11,single,Central force orbit,Radial perturbation,After oscillations
+2026,2,5,13,multi,Prisms,Refraction,Later
+2026,2,6,13,multi,Motion in switched fields,Independent vertical motion,Vertical part now and full problem later
+2026,2,7,14,multi,Electric potential,Coordinate geometry,Later
+2026,2,8,14,multi,Electric dipole,Rotational dynamics,Later
+2026,2,9,15,multi,Gas compression,Heat exchange,After thermal physics
+2026,2,10,16,numeric,Screw gauge,Reading correction,Measurement
+2026,2,11,16,numeric,Single slit diffraction,Measurement error,Later
+2026,2,12,17,numeric,Polarization,Refraction,Later
+2026,2,13,17,numeric,Galvanometer,Half deflection,Later
+2026,2,14,17,numeric,Dimension conversion,Electromagnetic constants,After dimensions with supplied relations
+2026,2,15,19,passage,Liquid flow,Time variation,After fluids
+2026,2,16,19,passage,Capacitance,Liquid redistribution,Later
