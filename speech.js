@@ -44,35 +44,39 @@ function spokenLine(v,roman,hindi,english=false){
  })[word.toLowerCase()])
 }
 // Only use fixed file names and bundled voices. Old preferences keep their device selection in Kinematics.
-const hasTeacher=id=>/^c[0-4]$/.test(id)
 const teacherSelected=()=>state.hindiTrack!=='original'
 function audioPath(id,teacher=teacherSelected()){
- return (teacher&&hasTeacher(id)?'audio/teacher/':'audio/')+id+'.mp3'
+ return (teacher?'audio/teacher/':'audio/')+id+'.mp3'
 }
+const bundledVoices=[
+ {name:'Hindi',lang:'Male',voiceURI:'teacher'},
+ {name:'Hindi',lang:'Female',voiceURI:'original'}
+]
+const trackName=()=>teacherSelected()?'Hindi · Male':'Hindi · Female'
 let track
 const studio=(english=!!state.lang)=>!english&&state.narrator!=='device'
-function playClip(id,rate=1,offset=0,onDone=()=>{}){
+function playClip(id,rate=1,offset=0,onDone=()=>{},teacher=teacherSelected()){
  silence()
- const a=track=new Audio('audio/'+id+'.mp3')
+ const a=track=new Audio(audioPath(id,teacher))
  a.playbackRate=rate
  if(offset)a.onloadedmetadata=()=>{a.currentTime=a.duration*offset}
  a.onended=onDone
  a.play().catch(()=>{if(track===a){onDone();toast('Audio could not load. Check your connection and try again.')}})
 }
-function chooseVoice(english=false){
+function chooseVoice(english=false,topicIndex=null){
  const field=english?'englishVoice':'hindiVoice'
  const text=english?'English':'Hinglish'
- modal(text+' voice','<p>Preview a voice for Kinematics.</p><select aria-label="Narrator" id="narrator" style="width:100%;padding:10px;border-radius:8px;margin-top:12px"></select><p id="availability"></p><button class="outline" id="sample">Preview</button><button class="primary" id="useVoice">Use voice</button>')
+ modal(text+' voice','<p>Listen to this topic with a different voice.</p><select aria-label="Narrator" id="narrator" style="width:100%;padding:10px;border-radius:8px;margin-top:12px"></select><p id="availability"></p><button class="outline" id="sample">Preview</button><button class="primary" id="useVoice">Use voice</button>')
  const picker=$('#narrator'),sample=$('#sample'),saveVoice=$('#useVoice'),notice=$('#availability')
  let list=[]
  function refresh(){
   list=candidates(english).filter(v=>v.localService)
-  if(!english)list.unshift({name:'Vidyora',lang:'Hindi',voiceURI:'studio'})
-  const chosen=picker.value||(studio(english)?'studio':voice(english)?.voiceURI)
+  if(!english)list.unshift(...bundledVoices)
+  const chosen=picker.value||(studio(english)?(teacherSelected()?'teacher':'original'):voice(english)?.voiceURI)
   picker.replaceChildren(...list.map(v=>new Option(v.name+' · '+v.lang,v.voiceURI)))
   if(list.some(v=>v.voiceURI===chosen))picker.value=chosen
   sample.disabled=saveVoice.disabled=!list.length
-  notice.textContent=english?(list.length?'Installed voices':'No English voice available.'):'Vidyora uses the included Hindi audio. Other voices use your device.'
+  notice.textContent=english?(list.length?'Installed voices':'No English voice available.'):'The two Hindi recordings also work in foundation classes. Installed voices apply to Kinematics only.'
  }
  refresh()
  synth?.addEventListener('voiceschanged',refresh)
@@ -80,9 +84,14 @@ function chooseVoice(english=false){
  picker.onchange=silence
  sample.onclick=()=>{
   silence()
-  if(picker.value==='studio')return playClip('b6')
   const v=list[picker.selectedIndex]
-  const speech=new SpeechSynthesisUtterance(spokenLine(v,clips[3][1][0][Number(english)],hindiBoard[6],english))
+  const index=Math.max(0,cue)
+  if(bundledVoices.includes(v)){
+   return playClip(topicIndex===null?'b'+index:'k'+topicIndex,1,0,()=>{},v.voiceURI==='teacher')
+  }
+  const line=topicIndex===null?clips[Math.floor(index/2)][1][index%2][Number(english)]:topics[topicIndex][2]
+  const hindi=topicIndex===null?hindiBoard[index]:hindiTopics[topicIndex]
+  const speech=new SpeechSynthesisUtterance(spokenLine(v,line,hindi,english))
   speech.voice=v
   speech.lang=v.lang
   speech.rate=.94
@@ -90,12 +99,14 @@ function chooseVoice(english=false){
   synth.speak(speech)
  }
  saveVoice.onclick=()=>{
-  if(!english)state.narrator=picker.value==='studio'?'studio':'device'
-  if(picker.value!=='studio')state[field]=picker.value
+  const bundled=bundledVoices.includes(list[picker.selectedIndex])
+  if(!english)state.narrator=bundled?'studio':'device'
+  if(bundled)state.hindiTrack=picker.value
+  else state[field]=picker.value
   state.voice=true
   persist()
   soundIcon()
   el.panel.close()
-  toast('Voice saved · '+list[picker.selectedIndex].name)
+  toast('Voice saved · '+picker.selectedOptions[0].textContent)
  }
 }

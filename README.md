@@ -12,7 +12,11 @@ Notes, attempts and study progress are stored in this browser. Use the profile m
 
 ## Narration
 
-The five Units and Measurements topics default to the new Hindi teacher voice (hm_omega). The voice menu also offers the original narration. Vidyora includes 54 original MP3 clips generated locally using [Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx) and the [Kokoro Hindi voice hf_alpha](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md). The model is not bundled. The foundation lessons always use the included audio. Kinematics also allows installed voices. English board narration needs a local English voice.
+Each of the 54 Hindi clips has two versions. Male (hm_omega) is the default. Female (hf_alpha) retains the original summaries. Change voice under the audio player or use Change voice in Kinematics. The choice is saved in this browser. Kinematics also accepts installed voices. English board narration needs a local English voice.
+
+Both sets of MP3s are synthetic and were generated locally using [Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx) and the [Hindi voice models](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md). No model needs to run in the browser. The new narration scripts are in [teacher.json](narration/teacher.json). The prefixes c, k and b refer to foundation topics, Kinematics topics and board cues respectively, all starting at zero.
+
+Contributors can render a preview locally using [render.py](narration/render.py) with kokoro-onnx 0.7.0, imageio-ffmpeg, NumPy, ONNX Runtime and the matching Kokoro v1.0 model and voices files. For example, run `python narration/render.py path/to/model.onnx path/to/voices.bin path/to/previews c4`. Review pronunciation and pacing before copying an MP3 into audio/teacher. Keep the weights and local preview folder outside the repository.
 
 ## Optional local tutor
 

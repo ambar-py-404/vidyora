@@ -35,7 +35,7 @@ function topic(i){
  <h2>Try it yourself</h2><p>Use SI units, positive east and up, g = 10 m/s² downward, level ground and no drag unless stated otherwise.</p>
  <div class="stack">${[a,b].map((prompt,j)=>`<section class="card"><span class="progress">${j?'B · Apply':'A · Foundation'}</span><p>${prompt}</p><details><summary>Hint</summary><p>${hint}</p></details><details><summary>Worked solution</summary><p>${j?sb:sa}</p><p>${repair}</p></details></section>`).join('')}</div>
  <div class="row stack"><a href="#${i?'k'+i:'home'}">← Previous</a><a class="outline right" href="#${i===11?'practice':'k'+(i+2)}">${i===11?'Projectile practice':'Next topic'} →</a></div></div>`
- $('#topicVoice').onclick=()=>{$('#listen').textContent='Listen';chooseVoice(false)}
+ $('#topicVoice').onclick=()=>{$('#listen').textContent='Listen';chooseVoice(false,i)}
  $('#listen').onclick=()=>{
   if(studio(false)){
    const button=$('#listen')

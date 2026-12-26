@@ -431,7 +431,7 @@ function lesson(i,j){
  <h2>${name}</h2><div class="equation">${formula}</div>
  <p>${explain}</p>
  <div class="row stack"><audio aria-label="Hindi explanation" controls preload="metadata" src="${audioPath('c'+index)}"></audio><button id="replay">${icon('repeat')} Replay</button></div>
- <div class="between stack">${hasTeacher('c'+index)?`<label>Voice <select id="teacherVoice" aria-label="Hindi voice"><option value="teacher">Hindi · Male</option><option value="original">Hindi · Female</option></select></label>`:'<span>Hindi audio</span>'}<select aria-label="Audio speed" id="audioSpeed"><option>0.8×</option><option selected>1×</option><option>1.25×</option><option>1.5×</option></select></div></section>
+ <div class="between stack"><label>Voice <select id="teacherVoice" aria-label="Hindi voice"><option value="teacher">Hindi · Male</option><option value="original">Hindi · Female</option></select></label><select aria-label="Audio speed" id="audioSpeed"><option>0.8×</option><option selected>1×</option><option>1.25×</option><option>1.5×</option></select></div></section>
  <section class="card stack"><span class="small">Worked example · 4 min</span><p>${example}</p></section>
  <section class="card stack notebook"><label for="scratch"><strong>Notebook</strong> · 4 min</label><p>${task}</p><textarea rows="3" id="scratch" aria-label="Notebook" maxlength="4000" placeholder="Work it out here or on paper"></textarea><span class="small">Saved on this device</span>
  <div class="walk"><div class="between"><b>Check your work</b><button class="textLink" id="walkNext">Show first step</button></div><ol id="walkSteps" aria-live="polite"></ol></div></section>
@@ -456,19 +456,24 @@ function lesson(i,j){
  const player=$('.unit audio')
  const speedPicker=$('#audioSpeed')
  const voicePicker=$('#teacherVoice')
- player.onloadedmetadata=()=>player.playbackRate=parseFloat(speedPicker.value)
+ if(['0.8×','1×','1.25×','1.5×'].includes(state.audioSpeed))speedPicker.value=state.audioSpeed
+ const applySpeed=()=>{player.defaultPlaybackRate=player.playbackRate=parseFloat(speedPicker.value)}
+ applySpeed()
+ player.onloadedmetadata=applySpeed
  $('#replay').onclick=()=>{player.currentTime=0;player.play().catch(()=>toast('Audio unavailable'))}
  if(voicePicker){
   voicePicker.value=teacherSelected()?'teacher':'original'
   voicePicker.onchange=()=>{
+   state.narrator='studio'
    state.hindiTrack=voicePicker.value
+   soundIcon()
    persist()
    player.pause()
    player.src=audioPath('c'+index)
    player.play().catch(()=>toast('Press play to hear the selected voice.'))
   }
  }
- $('#audioSpeed').onchange=e=>player.playbackRate=parseFloat(e.target.value)
+ speedPicker.onchange=()=>{applySpeed();state.audioSpeed=speedPicker.value;persist()}
  const notes=$('#scratch')
  notes.value=state.scratch[index]||''
  notes.oninput=()=>{state.scratch[index]=notes.value;persist()}

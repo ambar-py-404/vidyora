@@ -54,6 +54,33 @@ test('Hindi pronunciation and saved voice choice',()=>{
  state.hindiVoice='Ravi'
  assert.equal(choose().name,'Ravi')
 })
+test('New Hindi voice is the default, and original narration remains selectable',()=>{
+ const state={}
+ const [path,studio]=runInNewContext(read('speech.js')+'\n;[audioPath,studio]',{state})
+ assert.equal(path('c4'),'audio/teacher/c4.mp3')
+ assert.equal(studio(false),true)
+ assert.equal(studio(true),false)
+ state.hindiTrack='original'
+ assert.equal(path('c4'),'audio/c4.mp3')
+ assert.equal(path('k1'),'audio/k1.mp3')
+ assert.equal(path('b6',true),'audio/teacher/b6.mp3')
+ assert.equal(path('b6'),'audio/b6.mp3', 'preview does not save a voice')
+ state.narrator='device'
+ assert.equal(studio(false),false)
+})
+test('Each new Hindi track has a script and a distinct recording',()=>{
+ const lines=JSON.parse(read('narration/teacher.json'))
+ assert.equal(Object.keys(lines).length,54)
+ for(const [prefix,count] of [['c',30],['k',12],['b',12]]){
+  for(let i=0;i<count;i++){
+   const id=prefix+i
+   assert.ok(lines[id]?.length>30,id)
+   const voice=readFileSync(new URL('audio/teacher/'+id+'.mp3',import.meta.url))
+   assert.ok(voice.length>9000 && voice.toString('ascii',0,3)==='ID3',id)
+   assert.ok(!voice.equals(readFileSync(new URL('audio/'+id+'.mp3',import.meta.url))),id)
+  }
+ }
+})
 test('12 study blocks each have a check and two worked problems',()=>{
  const blocks=runInNewContext(read('topics.js')+'\n;topics')
  assert.equal(blocks.length,12)

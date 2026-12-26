@@ -247,7 +247,7 @@ el.sound.onclick=()=>{
  soundIcon()
  speak()
  persist()
- toast(state.voice?'Voice on · '+(studio()?'Vidyora':voice().name):'Voice muted')
+ toast(state.voice?'Voice on · '+(studio()?trackName():voice().name):'Voice muted')
 }
 el.language.onclick=()=>{
  state.lang=1-state.lang
@@ -304,7 +304,7 @@ el.course.onclick=()=>modal('Class 11 · JEE','<p>Week 1 includes foundations in
 el.course.addEventListener('click',()=>$('#browse').onclick=()=>{el.panel.close();location.hash='library'})
 el.profile.onclick=()=>{
  modal('Guest profile','<p>Study locally for free. Guest mode. Progress and notes stay in this browser. Anyone using the same browser profile can read them.</p><p>Board voice · <span id="voiceName"></span>. The foundation classes use Vidyora audio.</p><button class="outline" id="download">Export my work</button><button id="clear" class="outline">Reset progress</button>')
- $('#voiceName').textContent=studio()?'Vidyora':voice()?.name||'unavailable'
+ $('#voiceName').textContent=studio()?trackName():voice()?.name||'unavailable'
  $('#download').onclick=()=>{
   const a=document.createElement('a')
   a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}))
