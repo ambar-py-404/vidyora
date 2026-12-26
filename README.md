@@ -1,16 +1,30 @@
 # Vidyora · free learning, starting with Class 11 JEE
 
-**Classroom pilot 0.4**
+**Classroom pilot 0.5**
 
-Start on the study dashboard. The Kinematics path has 12 short concept lessons, each with a Hinglish explanation, a check and two self-study problems with hints and worked solutions. A missed concept is recommended first. The interactive board is available for Projectile Motion. These are introductory materials pending subject review.
+The first week introduces Class 11 Physics, Maths and Chemistry. Monday through Wednesday each have two foundation lessons. Each has five topics, worked examples, a notebook activity with a three-step walkthrough for every topic, and 15 numeric questions. Thursday and Friday use four self-study workshops with three Kinematics topics each. Saturday is for review and Sunday is free.
+
+A 90-minute slot is a suggested study budget including reading, writing and solving. The audio consists of short Hindi explanations. The 3 min 36 s Projectile Motion board is a supplementary interactive demo. The materials are original introductory exercises pending academic review. Full syllabus coverage and long-form recorded teaching remain in development.
 
 Open [index.html](index.html) in a modern browser after extracting the whole folder. For a consistent local origin with Node.js installed, run `node serve.mjs` inside this folder, then open [the classroom](http://127.0.0.1:8041/). No package installation, account, key, paid plan or hosted model is required. Stop the optional server with Ctrl+C.
 
-The first working class is a 3 minute 36 second introduction to Projectile Motion. Play any of six parts. Select a board label for a prepared explanation. Try Experiment with 35° and 55°, then at 45°. Use Practice to attempt 15 questions with hints and worked solutions. The two-week planner is a manual checklist. Other lessons remain on the roadmap.
+Notes, attempts and study progress are stored in this browser. Use the profile menu to export or clear local work. Anyone using the browser profile may see it. There is no cloud login or sync.
 
-The offline tutor uses keyword matching and prepared explanations. It can misunderstand a question. Open-ended AI is pending. The board is in English. Switch the explanation between Hinglish and English. Audio uses installed local browser voices where available. Quality and timing vary, especially for Roman Hindi. No recorded audio is bundled. Keep the transcript available. Controls include pause, seek, replay, speed, mute and focus mode.
+## Narration
 
-Notes, answers, bookmarks and progress use browser storage. Private mode or local-file restrictions can prevent persistence. Use the profile icon to export or clear your work. Avoid personal data in notes. No login, cloud sync, analytics or API integration is included.
+Vidyora includes 54 MP3 clips generated locally using [Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx) and the [Kokoro Hindi voice hf_alpha](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md). The model is not bundled. The foundation lessons always use the included audio. Kinematics also allows installed voices. English board narration needs a local English voice.
+
+## Optional local tutor
+
+The public classroom requires no account, external model or key. The projectile board uses prepared responses. To enable questions on the six foundation lessons, run a trusted local model with an OpenAI-compatible chat completions endpoint at 127.0.0.1 on port 11434 or 1234. Local inference uses your hardware. With Node.js 22 or later, set the exact model identifier in PowerShell and start the local server.
+
+```powershell
+$env:VIDYORA_MODEL = "your-model-name"
+$env:VIDYORA_PORT = "11434"
+node serve.mjs
+```
+
+Open http://127.0.0.1:8041/#api to test a question. If the local model requires authentication, supply VIDYORA_API_KEY through the server process environment only. Never commit secrets. Only the lesson context and submitted question accompany the tutor prompt. Notes and saved progress stay in the browser. Verify answers independently. External provider routing and automatic switching are not included.
 
 ## Start here
 

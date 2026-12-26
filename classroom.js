@@ -129,18 +129,20 @@ function outline(){
 const synth=window.speechSynthesis
 $('#chooseVoice').onclick=()=>chooseVoice(!!state.lang)
 function soundIcon(){
- const on=!!(state.voice&&voice())
+ const on=!!(state.voice&&(studio()||voice()))
  el.sound.innerHTML=icon(on?'volume':'mute')
  el.sound.title=on?'Mute local voice':'Enable local voice'
  el.sound.setAttribute('aria-label',el.sound.title)
 }
 synth?.addEventListener('voiceschanged',soundIcon)
 function silence(){
+ if(track){track.pause();track=null}
  utterance=null
  synth?.cancel()
 }
 function speak(){
  silence()
+ if(studio()&&state.voice&&playing)return playClip('b'+cue,speed,(t%duration)/duration)
  const v=voice()
  if(!v||!state.voice||!playing)return
  const line=spokenLine(v,el.words.textContent,hindiBoard[cue],!!state.lang).split(' ')
@@ -214,7 +216,7 @@ function start(){
  el.play.setAttribute('aria-label','Pause lesson')
  last=performance.now()
  speak()
- if(state.voice&&!voice())toast('No local voice detected. Text playback is active.')
+ if(state.voice&&!studio()&&!voice())toast('No local voice detected. Text playback is active.')
  frame=requestAnimationFrame(tick)
 }
 function jump(value,resume=true){
@@ -240,12 +242,12 @@ el.speed.onclick=()=>{
  speak()
 }
 el.sound.onclick=()=>{
- if(!voice()){toast('No local voice available. Install an English or Hindi system voice.');return}
+ if(!studio()&&!voice()){toast('No local voice available. Install an English or Hindi system voice.');return}
  state.voice=!state.voice
  soundIcon()
  speak()
  persist()
- toast(state.voice?'Voice on · '+voice().name:'Voice muted')
+ toast(state.voice?'Voice on · '+(studio()?'Vidyora':voice().name):'Voice muted')
 }
 el.language.onclick=()=>{
  state.lang=1-state.lang
@@ -298,11 +300,11 @@ el.notes.onclick=()=>{
  $('#finish').onclick=()=>el.panel.close()
  field.focus()
 }
-el.course.onclick=()=>modal('Class 11 · JEE','<p>Physics · Kinematics is the first interactive unit. The Maths and Chemistry outlines are in the Library.</p><p>Classes 1–10 and 12, other boards and entrance exams are planned.</p><button class="primary" id="browse">Open library</button>')
+el.course.onclick=()=>modal('Class 11 · JEE','<p>Week 1 includes foundations in Physics, Chemistry and Maths, followed by Kinematics workshops.</p><p>Classes 1–10 and 12, other boards and entrance exams are planned.</p><button class="primary" id="browse">Open library</button>')
 el.course.addEventListener('click',()=>$('#browse').onclick=()=>{el.panel.close();location.hash='library'})
 el.profile.onclick=()=>{
- modal('Guest profile','<p>Study locally for free. This pilot has no cloud account, API key or online AI. Progress and notes stay in this browser. Anyone using the same browser profile can read them.</p><p>Device narration · <span id="voiceName"></span>. Pronunciation varies by device. Only local voices are used.</p><button class="outline" id="download">Export my work</button><button id="clear" class="outline">Reset progress</button>')
- $('#voiceName').textContent=voice()?.name||'unavailable'
+ modal('Guest profile','<p>Study locally for free. Guest mode. Progress and notes stay in this browser. Anyone using the same browser profile can read them.</p><p>Board voice · <span id="voiceName"></span>. The foundation classes use Vidyora audio.</p><button class="outline" id="download">Export my work</button><button id="clear" class="outline">Reset progress</button>')
+ $('#voiceName').textContent=studio()?'Vidyora':voice()?.name||'unavailable'
  $('#download').onclick=()=>{
   const a=document.createElement('a')
   a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}))
@@ -344,31 +346,26 @@ function practice(){
  el.other.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{q=+b.dataset.q;practice()})
  $('#hint').onclick=()=>$('#feedback').textContent=hint
  $('#reveal').onclick=()=>$('#feedback').textContent=choices[correct]+'. '+why
- $('#review').onclick=()=>{location.hash='classroom';jump(2*duration*lesson,false)}
+ $('#review').onclick=()=>{location.hash='projectile';jump(2*duration*lesson,false)}
  $('#prevQ').onclick=()=>{q--;practice()}
  $('#nextQ').onclick=()=>{
   if(q<bank.length-1){q++;practice();return}
   const todo=bank.findIndex((a,i)=>state.answers[i]!==a[2])
   modal('Practice progress','<p>'+score+' solved · '+(answered()-score)+' to correct · '+(bank.length-answered())+' unattempted</p><button id="again" class="primary">'+(todo>=0?'Continue with question '+(todo+1):'Back to lesson')+'</button>')
-  $('#again').onclick=()=>{el.panel.close();if(todo<0)location.hash='classroom';else{q=todo;practice()}}
+  $('#again').onclick=()=>{el.panel.close();if(todo<0)location.hash='projectile';else{q=todo;practice()}}
  }
-}
-function planner(){
- const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']
- const schedule=[['Units & errors','Sets & intervals'],['Mole ratios','Position & direction'],['Function graphs','Limiting reactant'],['Graph areas','Angles & components'],['Uniform acceleration','Atomic models'],['Mixed check','Error review'],[],['Vectors','Trig practice'],['Orbitals','Relative motion'],['Quadratic roots','Periodic trends'],['Projectile Motion','Slope preview'],['Circular motion','Periodic reasoning'],['Mixed check','Error review'],[]]
- el.other.innerHTML='<div class="lesson"><span class="progress">Class 11 · Two-week trial</span><h1>Study plan</h1><p>Two study blocks per day. Take a break in between. Saturday is for review and Sunday stays free. Only Projectile Motion has an interactive player so far. Use the other slots with your own study materials.</p><div class="stack">'+schedule.map((day,i)=>'<div class="card"><strong>Week '+(1+Math.floor(i/7))+' · '+days[i%7]+'</strong><div class="row">'+(day.length?day.map((item,j)=>'<label><input type="checkbox" data-plan="'+(2*i+j)+'" '+(state.plan[2*i+j]?'checked':'')+'> '+item+'</label>').join(''):'Rest day')+(i===10?'<a class="right" href="#classroom">Open class →</a>':'')+'</div></div>').join('')+'</div></div>'
- el.other.querySelectorAll('[data-plan]').forEach(b=>b.onchange=()=>{state.plan[b.dataset.plan]=b.checked;persist()})
 }
 function library(){
  el.other.innerHTML=`<div class="lesson"><span class="progress">Class 11 · JEE</span><h1>Library</h1><div class="stack">
- <div class="card"><span class="small">Physics · Kinematics ${state.bookmark?' · Bookmarked':''}</span><h2>Projectile Motion</h2><p>${state.done.length} of 6 parts complete · ${answered()} of 15 questions attempted</p><div class="row"><a href="#classroom">Open lesson →</a><a href="#practice">Practice →</a></div></div>
+ <div class="card"><span class="small">Physics · Kinematics ${state.bookmark?' · Bookmarked':''}</span><h2>Projectile Motion</h2><p>${state.done.length} of 6 parts complete · ${answered()} of 15 questions attempted</p><div class="row"><a href="#projectile">Open lesson →</a><a href="#practice">Practice →</a></div></div>
  <div class="card"><h2>Reading materials</h2><p>Original exercises and teaching notes in Markdown. Open or download the files for offline reading.</p>
  <div class="stack">${[['curriculum/MOTION-PRACTICE','Kinematics · 24 questions with hints'],['curriculum/KINEMATICS','Projectile Motion · 15 written questions'],['curriculum/CLASS-11','Physics, Chemistry and Maths · topic map'],['curriculum/ADVANCED-MAP','Advanced syllabus comparison'],['research/MOTION','Past paper walkthroughs'],['research/MATHS-CHEMISTRY','Maths and Chemistry · exam analysis']].map(([url,name])=>'<a class="outline" href="'+url+'.md" download>'+name+'</a>').join('')}</div></div></div></div>`
 }
 function route(){
  silence()
  const section=location.hash.slice(1)||'home'
- const pages={home:dashboard,practice,planner,library}
+ stopSession()
+ const pages={home:dashboard,classroom:classroomCatalog,practice,planner:()=>dashboard(true),library,kinematics,questions:questionBank,api:apiPage,...batchRoutes()}
  const block=/^k([1-9]|1[0-2])$/.test(section)
  const active=block||Object.hasOwn(pages,section)
  const page=block?()=>topic(Number(section.slice(1))-1):pages[section]
@@ -377,7 +374,7 @@ function route(){
  el.other.hidden=!active
  focusMode(false)
  if(active){pause();page()}
- document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+(block?'home':active?section:'classroom')))
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+(block||/^lesson|^workshop|^kinematics|^projectile/.test(section)?'classroom':section==='practice'?'questions':section)))
  window.scrollTo(0,0)
 }
 window.addEventListener('hashchange',route)

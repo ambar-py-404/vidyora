@@ -38,7 +38,7 @@ test('No runtime external assets',()=>{
  for(const [,file] of html.matchAll(/(?:src|href)="([^"#]+)"/g)){
   assert.ok(!file.includes(':') && existsSync(new URL(file,import.meta.url)),file)
  }
- assert.ok(html.includes("connect-src 'none'"))
+ assert.ok(html.includes("connect-src 'self'"))
 })
 test('Hindi pronunciation and saved voice choice',()=>{
  const voices=['Ravi','Heera'].map(name=>({name,lang:'en-IN',voiceURI:name,localService:true}))
@@ -62,4 +62,60 @@ test('12 study blocks each have a check and two worked problems',()=>{
   assert.ok(block.every(Boolean))
   assert.notEqual(block[4],block[5])
  }
+})
+
+test('Six foundation lessons, 90 numeric answers, audio and hint coverage',()=>{
+ const [batch,hints,walks]=runInNewContext(read('batch.js')+'\n'+read('study.js')+'\n;[courses,clues,walkthroughs]')
+ assert.equal(batch.length,6)
+ const questions=new Set()
+ batch.forEach(({steps},i)=>{
+  assert.equal(steps.length,5)
+  steps.forEach((row,j)=>{
+   assert.equal(row.length,14)
+   assert.equal(walks[5*i+j].length,3)
+   assert.ok(row.every(Boolean))
+   for(let n=0;n<3;n++){
+    questions.add(row[5+3*n])
+    assert.ok(Number.isFinite(Number(row[6+3*n].replace('−','-'))))
+    assert.ok(hints[5*i+j][n])
+   }
+  })
+ })
+ assert.equal(questions.size,90)
+ for(const [prefix,count] of [['c',30],['b',12],['k',12]]){
+  for(let n=0;n<count;n++){
+   const track=readFileSync(new URL('audio/'+prefix+n+'.mp3',import.meta.url))
+   assert.ok(track.length>9000 && track.toString('ascii',0,3)==='ID3', prefix+n)
+  }
+ }
+})
+
+import {ask} from './serve.mjs'
+import {Readable} from 'node:stream'
+test('Local tutor limits origin, port and payload, and returns only an answer',async()=>{
+ let calls=0
+ const origin='http://127.0.0.1:8041'
+ async function run(from=origin,port='11434',question='Explain units'){
+  const req=Readable.from([Buffer.from(JSON.stringify({context:'Physics',question}))])
+  req.method='POST'
+  req.headers={origin:from,'content-type':'application/json'}
+  const res={setHeader(){},writeHead(code){this.code=code;return this},end(data){this.data=data}}
+  const env={VIDYORA_MODEL:'demo',VIDYORA_PORT:port,VIDYORA_API_KEY:'test-only'}
+  await ask(req,res,env,async(url,options)=>{
+   calls++
+   assert.equal(url,'http://127.0.0.1:11434/v1/chat/completions')
+   assert.equal(options.redirect,'error')
+   assert.equal(options.headers.Authorization,'Bearer test-only')
+   assert.equal(JSON.parse(options.body).model,'demo')
+   return Response.json({choices:[{message:{content:'1 m = 100 cm'}}],other:'unrelated'})
+  })
+  return res
+ }
+ assert.equal((await run('https://example.org')).code,403)
+ assert.equal((await run(origin,'123')).code,503)
+ assert.equal((await run(origin,'11434','x'.repeat(501))).code,400)
+ const res=await run()
+ assert.equal(calls,1)
+ assert.equal(res.code,200)
+ assert.deepEqual(JSON.parse(res.data),{answer:'1 m = 100 cm'})
 })

@@ -43,19 +43,30 @@ function spokenLine(v,roman,hindi,english=false){
   ek:'ake',hai:'hey',hain:'hen',ko:'koh',ki:'kee',bhi:'bhee',aur:'ore',par:'pur',se:'say',ka:'kaa',kya:'kyaa',ab:'ub',liye:'lee-yay',sirf:'sirf',nahi:'nahee',neeche:'nee-chay',upar:'oopar',toh:'toh',ho:'ho',woh:'voh',ye:'yeh',cos:'cosine',u:'you'
  })[word.toLowerCase()])
 }
+let track
+const studio=(english=!!state.lang)=>!english&&state.narrator!=='device'
+function playClip(id,rate=1,offset=0,onDone=()=>{}){
+ silence()
+ const a=track=new Audio('audio/'+id+'.mp3')
+ a.playbackRate=rate
+ if(offset)a.onloadedmetadata=()=>{a.currentTime=a.duration*offset}
+ a.onended=onDone
+ a.play().catch(()=>{if(track===a){onDone();toast('Audio could not load. Check your connection and try again.')}})
+}
 function chooseVoice(english=false){
  const field=english?'englishVoice':'hindiVoice'
  const text=english?'English':'Hinglish'
- modal(text+' voice','<p>Choose a device voice, then listen to a sample.</p><select aria-label="Narrator" id="narrator" style="width:100%;padding:10px;border-radius:8px;margin-top:12px"></select><p id="availability"></p><button class="outline" id="sample">Preview</button><button class="primary" id="useVoice">Use voice</button>')
+ modal(text+' voice','<p>Preview a voice for Kinematics.</p><select aria-label="Narrator" id="narrator" style="width:100%;padding:10px;border-radius:8px;margin-top:12px"></select><p id="availability"></p><button class="outline" id="sample">Preview</button><button class="primary" id="useVoice">Use voice</button>')
  const picker=$('#narrator'),sample=$('#sample'),saveVoice=$('#useVoice'),notice=$('#availability')
  let list=[]
  function refresh(){
   list=candidates(english).filter(v=>v.localService)
-  const chosen=picker.value||voice(english)?.voiceURI
+  if(!english)list.unshift({name:'Vidyora',lang:'Hindi',voiceURI:'studio'})
+  const chosen=picker.value||(studio(english)?'studio':voice(english)?.voiceURI)
   picker.replaceChildren(...list.map(v=>new Option(v.name+' · '+v.lang,v.voiceURI)))
   if(list.some(v=>v.voiceURI===chosen))picker.value=chosen
   sample.disabled=saveVoice.disabled=!list.length
-  notice.textContent=!english&&!list.some(isHindi)?'No local Hindi voice found. Add a Hindi speech voice in your device settings and reopen the browser for better Hinglish pronunciation.':!list.length?'No local English voice found.':'Only installed voices are used. Hindi voices use a separate pronunciation script.'
+  notice.textContent=english?(list.length?'Installed voices':'No English voice available.'):'Vidyora uses the included Hindi audio. Other voices use your device.'
  }
  refresh()
  synth?.addEventListener('voiceschanged',refresh)
@@ -63,6 +74,7 @@ function chooseVoice(english=false){
  picker.onchange=silence
  sample.onclick=()=>{
   silence()
+  if(picker.value==='studio')return playClip('b6')
   const v=list[picker.selectedIndex]
   const speech=new SpeechSynthesisUtterance(spokenLine(v,clips[3][1][0][Number(english)],hindiBoard[6],english))
   speech.voice=v
@@ -72,7 +84,8 @@ function chooseVoice(english=false){
   synth.speak(speech)
  }
  saveVoice.onclick=()=>{
-  state[field]=picker.value
+  if(!english)state.narrator=picker.value==='studio'?'studio':'device'
+  if(picker.value!=='studio')state[field]=picker.value
   state.voice=true
   persist()
   soundIcon()
