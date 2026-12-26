@@ -40,3 +40,12 @@ test('No runtime external assets',()=>{
  }
  assert.ok(html.includes("connect-src 'none'"))
 })
+test('12 study blocks each have a check and two worked problems',()=>{
+ const blocks=runInNewContext(read('topics.js')+'\n;topics')
+ assert.equal(blocks.length,12)
+ for(const block of blocks){
+  assert.equal(block.length,13)
+  assert.ok(block.every(Boolean))
+  assert.notEqual(block[4],block[5])
+ }
+})

@@ -1,6 +1,8 @@
 # Vidyora · free learning, starting with Class 11 JEE
 
-**Classroom pilot 0.3 · 26 December 2026**
+**Classroom pilot 0.4**
+
+Start on the study dashboard. The Kinematics path has 12 short concept lessons, each with a Hinglish explanation, a check and two self-study problems with hints and worked solutions. A missed concept is recommended first. The interactive board is available for Projectile Motion. These are introductory materials pending subject review.
 
 Open [index.html](index.html) in a modern browser after extracting the whole folder. For a consistent local origin with Node.js installed, run `node serve.mjs` inside this folder, then open [the classroom](http://127.0.0.1:8041/). No package installation, account, key, paid plan or hosted model is required. Stop the optional server with Ctrl+C.
 

@@ -2,6 +2,7 @@ const $=s=>document.querySelector(s)
 const ids='play seek back next cur total sound speed expand lab angle deg measure launch steps count lines words language repeat notes save course profile ask doubt suggest panel panelTitle close body toast screen player other classroom labPanel'.split(' ')
 const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]))
 const paths={
+ home:'M3 10l9-7 9 7v11h-6v-7H9v7H3z',
  board:'M3 4h18v14H3z M8 22l4-4 4 4 M7 13l3-4 3 3 4-5',
  books:'M4 4v16M8 4v16M12 6v14M16 4l5 15',calendar:'M3 5h18v16H3z M7 3v4m10-4v4M3 10h18M8 14h1m5 0h1m-7 3h1',
  target:'M21 12a9 9 0 1 1-9-9 M17 12a5 5 0 1 1-5-5 M12 12l9-9m-4 1v3h3',
@@ -24,7 +25,7 @@ function icon(k){
 }
 document.querySelectorAll('[data-i]').forEach(b=>b.insertAdjacentHTML('afterbegin',icon(b.dataset.i)))
 const key='vidyora.pilot.1'
-let state={done:[],seen:{},answers:{},attempts:{},t:0,note:'',lang:0,bookmark:false,voice:true,plan:{}}
+let state={checks:{},done:[],seen:{},answers:{},attempts:{},t:0,note:'',lang:0,bookmark:false,voice:true,plan:{}}
 try {Object.assign(state,JSON.parse(localStorage.getItem(key)))}catch{}
 let warn=false,timeout
 function toast(text){
@@ -368,14 +369,18 @@ function library(){
  <div class="stack">${[['curriculum/MOTION-PRACTICE','Kinematics · 24 questions with hints'],['curriculum/KINEMATICS','Projectile Motion · 15 written questions'],['curriculum/CLASS-11','Physics, Chemistry and Maths · topic map'],['curriculum/ADVANCED-MAP','Advanced syllabus comparison'],['research/MOTION','Past paper walkthroughs'],['research/MATHS-CHEMISTRY','Maths and Chemistry · exam analysis']].map(([url,name])=>'<a class="outline" href="'+url+'.md" download>'+name+'</a>').join('')}</div></div></div></div>`
 }
 function route(){
- const section=location.hash.slice(1)
- const page=({practice,planner,library})[section]
- const active=Object.hasOwn({practice,planner,library},section)
+ silence()
+ const section=location.hash.slice(1)||'home'
+ const pages={home:dashboard,practice,planner,library}
+ const block=/^k([1-9]|1[0-2])$/.test(section)
+ const active=block||Object.hasOwn(pages,section)
+ const page=block?()=>topic(Number(section.slice(1))-1):pages[section]
+ document.title=(block?topics[Number(section.slice(1))-1][0]:section==='home'?'Study dashboard':active?section:'Projectile Motion')+' · Vidyora'
  el.classroom.hidden=active
  el.other.hidden=!active
  focusMode(false)
  if(active){pause();page()}
- document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+(active?section:'classroom')))
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+(block?'home':active?section:'classroom')))
  window.scrollTo(0,0)
 }
 window.addEventListener('hashchange',route)
